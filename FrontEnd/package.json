@@ -13,7 +13,7 @@
     "build:demo": "VITE_DEMO=true VITE_PEEPSURL=\"${DEMO_BASE:-/}api\" vite build"
   },
   "dependencies": {
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "dayjs": "^1.11.23",
     "formik": "^2.4.9",
     "react": "^19.3.0",
